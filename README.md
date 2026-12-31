@@ -28,7 +28,7 @@ Customers get fresh products at a lower cost.
     - `feature/order`
     - `feature/dashboard`
   
-##User Stories:
+## User Stories
 
 *US-1:* As a farmer, I want to register on AgroMart, so that I can sell my products online.
 
@@ -50,7 +50,7 @@ Customers get fresh products at a lower cost.
 
 *US-10:* As an admin, I want to view total sales and best-selling products on a dashboard, so that I can manage the platform easily.
 
-##Acceptance Criteria:
+## Acceptance Criteria
 
 *US-1: Farmer Registration*
 - *Given* the farmer is on the registration page
