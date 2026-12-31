@@ -25,7 +25,31 @@ Customers get fresh products at a lower cost.
     - feature/cart
     - feature/order
     - feature/dashboard
-## Acceptance Criteria - 10 User Stories
+
+# User Stories:
+
+*US-1:* As a farmer, I want to register on AgroMart, so that I can sell my products online.
+
+*US-2:* As a customer, I want to register on AgroMart, so that I can buy fresh products directly from farmers.
+
+*US-3:* As a user, I want to log in securely, so that I can access my account.
+
+*US-4:* As a farmer, I want to add my products with photo, price and quantity, so that customers can see and buy them.
+
+*US-5:* As a customer, I want to view all available products, so that I can choose what to buy.
+
+*US-6:* As a customer, I want to search for a product by name, so that I can find it quickly.
+
+*US-7:* As a customer, I want to add products to the cart, so that I can buy many products together.
+
+*US-8:* As a customer, I want to place an order, so that I can get fresh products at home.
+
+*US-9:* As a farmer, I want to view orders received from customers, so that I can prepare and deliver the products.
+
+*US-10:* As an admin, I want to view total sales and best-selling products on a dashboard, so that I can manage the platform easily.
+
+
+## Acceptance Criteria:
 
 ### US01 - Login and Authentication
 - Given the user has a valid account.
