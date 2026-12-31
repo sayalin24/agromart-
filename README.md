@@ -19,6 +19,7 @@ Customers get fresh products at a lower cost.
 - main branch: Final and stable code
 - feature/* branches: One branch for each new feature
     - feature/login
+    - feature/Registration
     - feature/add-product
     - feature/search
     - feature/cart
